@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sama Abdou, AI and machine learning engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef1f2;--ink:#10222e;--muted:#4d626f;--line:#c5cfd4;--box:#e0a500;--link:#0a5f68;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1b23;--ink:#e6edf0;--muted:#9db0bb;--line:#2b3d49;--box:#f2bb1d;--link:#6fc9d1}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1b23;--ink:#e6edf0;--muted:#9db0bb;--line:#2b3d49;--box:#f2bb1d;--link:#6fc9d1}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 Archivo,system-ui,sans-serif}
+main,header,footer{max-width:56rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--box);outline-offset:2px}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;padding:1.25rem 0}
+header{padding-bottom:3rem}
+.detect{display:inline-block;border:3px solid var(--box);margin:3.5rem 0 1.5rem;position:relative;padding:.4rem 1rem}
+.detect span{position:absolute;left:-3px;bottom:100%;background:var(--box);color:#10222e;font-weight:600;font-size:.85rem;padding:.15rem .6rem}
+h1{font-size:clamp(2.6rem,11vw,6rem);font-stretch:118%;font-weight:800;line-height:1.02}
+header p{max-width:36rem;font-size:1.2rem}
+section{border-top:1px solid var(--line);padding:2.5rem 0}
+h2{font-size:1.7rem;font-stretch:118%;margin-bottom:1.5rem}
+h3{font-size:1.12rem;line-height:1.35}
+.row{display:grid;grid-template-columns:11rem 1fr;gap:.25rem 1.5rem;margin-bottom:1.75rem}
+.when,.tools{color:var(--muted);font-size:.92rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2rem}
+.grid article{border-left:3px solid var(--box);padding-left:1rem}
+ul{padding-left:1.1rem}
+footer{border-top:1px solid var(--line);padding-top:2rem;padding-bottom:3rem}
+@media (max-width:36rem){.row{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+header,#rov{--ink:#eaf4f6;--muted:#a5c0ca;--line:#1f4556;--box:#ffc629;--link:#7fe0e6;color:var(--ink);background:radial-gradient(120% 90% at 80% 0,#12485a,#07161f 70%);border-radius:18px}
+header{margin-top:.75rem;padding-bottom:1.5rem}
+nav a{font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
+.detect{margin-top:3rem;animation:lock .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes lock{from{transform:scale(1.18);opacity:0}}
+canvas{display:block;width:100%;height:150px;margin-top:2rem}
+.cap{font-size:.85rem!important;color:var(--muted)}
+#rov{padding:2.25rem 1.25rem;margin:1rem 0 2.5rem;border:0}
+.ranks{display:flex;flex-wrap:wrap;gap:1rem 3rem;margin-bottom:2rem}
+.ranks b{display:block;font-size:4rem;line-height:1;font-stretch:125%;color:var(--box)}
+.grid article{border:1px solid var(--line);border-radius:4px;padding:1.1rem;position:relative;transition:transform .2s,border-color .2s}
+.grid article:hover{border-color:var(--box);transform:translateY(-3px)}
+.grid article:hover::before,.grid article:hover::after{content:"";position:absolute;width:16px;height:16px;border:3px solid var(--box)}
+.grid article:hover::before{left:-3px;top:-3px;border-width:3px 0 0 3px}
+.grid article:hover::after{right:-3px;bottom:-3px;border-width:0 3px 3px 0}
+@media (prefers-reduced-motion:reduce){.detect{animation:none}.grid article{transition:none}}
+</style>
+</head>
+<body>
+<header>
+<nav><a href="#projects">Projects</a><a href="#work">Experience</a><a href="#rov">ROV</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="detect"><span>AI and ML engineer</span><h1>Sama Abdou</h1></div>
+<p>I work on deep learning, computer vision and natural language processing. I’m a Delivery Engineer at Cerrion in Alexandria, Egypt, deploying models that catch defects on industrial production lines.</p>
+<canvas id="line" aria-hidden="true"></canvas>
+<p class="cap">Illustration of visual defect detection on a production line.</p>
+</header>
+<main>
+<section id="projects"><h2>Projects</h2><div class="grid">
+<article><h3>Sign language detection</h3><p>My component of a graduate project, a multimodal meeting assistant: a service running a Transformer model trained on KArSL-502 with MediaPipe keypoints.</p><p class="tools">Transformers, TensorFlow, MediaPipe, FastAPI, Docker</p></article>
+<article><h3>Tweet sentiment classification</h3><p>Compared LSTM, RNN and feedforward models on 45K tweets, with tuning, data augmentation and pretrained embeddings.</p><p class="tools">Python, PyTorch, TensorFlow</p></article>
+<article><h3>Language modeling and sentiment analysis</h3><p>Built N-gram language models on IMDB reviews, plus Naive Bayes and logistic regression from scratch on the Stanford Sentiment Treebank.</p><p class="tools">Python, NumPy, scikit-learn</p></article>
+<article><h3>Augmented reality and image mosaics</h3><p>Used SIFT matching and homographies to overlay video onto a book cover and stitch images into panoramas.</p><p class="tools">Python, OpenCV</p></article>
+<article><h3>Connect 4 AI agent</h3><p>A playable game using Minimax, alpha-beta pruning and Expected Minimax, with performance comparisons.</p><p class="tools">Python, Java, C++</p></article>
+</div></section>
+<section id="work"><h2>Experience</h2>
+<div class="row"><p class="when">August 2026 – Present</p><div><h3>Delivery Engineer, Cerrion</h3><p>I build and deploy anomaly and defect detection models, validate them on real production-line samples, and analyze false positives and negatives to fix annotations and improve performance.</p></div></div>
+<div class="row"><p class="when">August 2025</p><div><h3>Software Engineer Intern, Ejada Systems</h3><p>Built backend services and RESTful APIs in .Net in a microservices architecture.</p></div></div>
+<div class="row"><p class="when">April 2024</p><div><h3>Hackathon participant, NYU Abu Dhabi</h3><p>Took third place with an international team, working on PFAS water contamination with an AI and quantum platform.</p></div></div>
+</section>
+<section id="rov"><h2>Underwater robotics (ROV)</h2>
+<div class="ranks"><p><b>1st</b>MATE Egypt Regional ROV Competition, April 2025</p><p><b>5th</b>MATE International ROV Competition</p></div>
+<div class="row"><p class="when">September 2023 – October 2025</p><div><h3>Software Engineer, M.I.A Robotics</h3><p>Worked on computer vision problems and trained data with YOLO for Made In Alexandria Robotics.</p></div></div>
+<div class="row"><p class="when">October 2024 – May 2025</p><div><h3>Team Leader, M.I.A Robotics</h3><p>Led four engineers building the control and camera GUI. We won the regional competition and qualified for the international one.</p></div></div>
+<div class="row"><p class="when">April 2025</p><div><h3>Control GUI for the ROV</h3><p>A responsive web app in Svelte, Material UI and JavaScript, using ROS and the ROSBridge WebSocket for real-time, two-way communication with STM microcontrollers.</p></div></div>
+</section>
+<section id="skills"><h2>Skills and education</h2>
+<div class="row"><p class="when">Languages</p><p>Python, C++, C, Java, C#, JavaScript, SQL</p></div>
+<div class="row"><p class="when">AI and ML</p><p>PyTorch, TensorFlow, Keras, scikit-learn, OpenCV, YOLO, MediaPipe, NumPy, Pandas, Matplotlib</p></div>
+<div class="row"><p class="when">Systems and tools</p><p>FastAPI, Docker, Git and GitHub, ROS, Spark, MySQL</p></div>
+<div class="row"><p class="when">September 2021 – July 2026</p><div><h3>Computer and Communications Engineering</h3><p>Faculty of Engineering, Alexandria University. CGPA 3.71 / 4.0. Coursework includes Artificial Intelligence, Deep Learning, Natural Language Processing and Computer Vision.</p></div></div>
+</section>
+ </main>
+<footer id="contact"><h2>Contact</h2>
+<p><a href="mailto:samaabdou2003@gmail.com">samaabdou2003@gmail.com</a></p>
+<p><a href="https://www.linkedin.com/in/sama-abdou-2586b6193/" target="_blank" rel="noopener">LinkedIn</a></p>
+<p><a href="https://github.com/Sama-Abdou" target="_blank" rel="noopener">GitHub</a></p>
+</footer>
+<script>
+(()=>{const c=document.getElementById('line'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let w,t=0;const H=150;
+function size(){const d=devicePixelRatio||1;w=c.clientWidth;c.width=w*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);if(still)draw()}
+function draw(){x.clearRect(0,0,w,H);x.fillStyle='#1f4556';x.fillRect(0,112,w,3);
+const gap=130,scan=w/2,first=Math.floor(t/gap);
+for(let i=0;i<w/gap+2;i++){const k=first-i,px=t-k*gap-40,bad=((k%4)+4)%4===1;
+x.fillStyle='#8fb3bf';x.beginPath();x.arc(px,82,28,0,7);x.fill();
+x.fillStyle='#07161f';x.beginPath();x.arc(px,82,9,0,7);x.fill();
+if(bad){x.strokeStyle='#07161f';x.lineWidth=3;x.beginPath();x.moveTo(px+8,58);x.lineTo(px+16,72);x.lineTo(px+12,78);x.lineTo(px+25,88);x.stroke()}
+if(px>scan){const col=bad?'#ffc629':'#5ee6a8';x.strokeStyle=x.fillStyle=col;x.lineWidth=2;x.strokeRect(px-34,48,68,68);x.font='600 12px Archivo,sans-serif';x.fillText(bad?'defect 0.94':'ok 0.99',px-34,40)}}
+x.fillStyle='#7fe0e6';x.fillRect(scan,20,2,100)}
+addEventListener('resize',size);size();
+if(!still){(function loop(){t+=.7;draw();requestAnimationFrame(loop)})()}})();
+</script>
+</body>
+</html>
